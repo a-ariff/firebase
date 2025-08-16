@@ -1,2 +1,2 @@
 # firebase
-Firebase Hosting site for Ariff Mohamed | ariff.nz web profile.
+Firebase Hosting site for Ariff Mohamed | aglobaltec.com web profile.
